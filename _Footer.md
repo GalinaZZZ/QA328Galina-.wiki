@@ -1,0 +1,1 @@
+![123](https://yandex.ru/images/search?from=tabbar&img_url=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D5884443858238257&lr=39&p=3&pos=53&rpt=simage&text=вамбата)
